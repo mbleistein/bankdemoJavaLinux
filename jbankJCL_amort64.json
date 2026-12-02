@@ -1,0 +1,785 @@
+{
+  "ESCWAVersion": "8.0.18",
+  "mfDirectoryServerVersion": "2.0.36",
+  "mfServerList": [
+    {
+      "CN": "AMORT64",
+      "mfUID": "a6a18c80-f833-4e76-918e-7222cc845705",
+      "mfError": "CASST0001I Server manager termination completed successfully 16:53:28",
+      "mfStatusHistory": "MDS3704I Start request by EDS user ID \"SYSAD\" under system ID \"\" using ES ID \"SYSAD\"... 14:42:06 11/16/26\r\nMDS1001I Console startup query from PID 20304 using ES ID \"SYSAD\" under system ID \"SYSTEM\"... 14:42:07 11/16/26\r\nMDS3700I Start request \"casstart -rAMORT64 -m127.0.0.1:86 -x -S:c\" issued by EDS user ID \"SYSAD\" under system ID \"\" using ES ID \"SYSAD\" pending... 14:42:08 11/16/26\r\nMDS1002I Server startup query from PID 17076 using ES ID \"SYSAD\" under system ID \"SYSTEM\"... 14:42:08 11/16/26\r\nMDS1003I Server Manager PID 17076 startup initiated using ES ID \"SYSAD\" under system ID \"SYSTEM\"... 14:42:08 11/16/26\r\nMDS3801I Server started successfully... 14:42:09 11/16/26\r\nMDS4704I Stop request by EDS user ID \"SYSAD\" under system ID \"\" using ES ID \"SYSAD\"... 16:53:17 11/18/26\r\nMDS4700I Stop request \"casstop -m127.0.0.1:86 -rAMORT64 -x\" issued by EDS user ID \"SYSAD\" under system ID \"\" using ES ID \"SYSAD\" pending... 16:53:18 11/18/26\r\nMDS3801I Server started successfully... 16:53:21 11/18/26\r\nML5019I Server marked as stopped... 16:53:29 11/18/26\r\nCASST0001I Server manager termination completed successfully 16:53:28",
+      "mfCAS64Bit": 1,
+      "mfCASIMSEnabled": 0,
+      "mfCASPLIEnabled": 0,
+      "mfCASMTOEnabled": 0,
+      "mfCASHSFEnabled": 0,
+      "mfCASBatchEnabled": 0,
+      "mfMQLEnabled": 0,
+      "mfCASAuxiliaryTrace": 0,
+      "mfCASCICSEZASOKET": 0,
+      "mfCASCICSPersonality": 0,
+      "mfCASColdStartTrace": 1,
+      "mfCASConsoleLogSize": 0,
+      "mfCASDumpOnAbend": 1,
+      "mfCASEventLogError": 0,
+      "mfCASEventLogInformational": 0,
+      "mfCASEventLogSevere": 0,
+      "mfCASEventLogWarning": 0,
+      "mfCASHSFCreateJCLFileRecords": 0,
+      "mfCASHSFMaxDisplayRecords": 256,
+      "mfCASHSFMaxFileSize": 0,
+      "mfCASHSFWriteToDisk": 0,
+      "mfCASIMSCodesetBias": "A",
+      "mfCASIMSDBDataCompression": 1,
+      "mfCASIMSDBDumpOnDeadlock": 0,
+      "mfCASIMSDBDumpOnLockTimeout": 0,
+      "mfCASIMSDBIRLMLocking": 0,
+      "mfCASIMSDBKeyCompression": 1,
+      "mfCASIMSDBLockedResourceTimeout": 30,
+      "mfCASIMSDBRollforwardRecovery": 0,
+      "mfCASIMSDefaultMQName": 1,
+      "mfCASIMSKeypointFrequency": 64,
+      "mfCASIMSMFSAttributeBias": "B",
+      "mfCASIMSMFSNullChar": "x'1A'",
+      "mfCASIMSTMMQBufferCount": 2,
+      "mfCASIMSTMMQColdStart": "N",
+      "mfCASIMSTMMQMaxBlocks": 32,
+      "mfCASIMSTMMQPersistColdStart": 0,
+      "mfCASIMSTMTransThreshold": 0,
+      "mfCASIMSTrailingSpace": 1,
+      "mfCASLocalTraceSize": 341,
+      "mfCASPerformanceMonitor": 0,
+      "mfCASPurgeLogs": 0,
+      "mfCASRemoteDebug": 0,
+      "mfCASShMemCushion": 32,
+      "mfCASShMemPages": 512,
+      "mfCASShowConsole": 0,
+      "mfCASSICount": 2,
+      "mfCASStartOnSystemStart": 0,
+      "mfCASTraceFlagsApplication": 0,
+      "mfCASTraceFlagsApplicationContainer": 0,
+      "mfCASTraceFlagsCommunications": 0,
+      "mfCASTraceFlagsExit": 0,
+      "mfCASTraceFlagsRequestHandler": 0,
+      "mfCASTraceFlagsRMInterface": 0,
+      "mfCASTraceFlagsStorageControl": 0,
+      "mfCASTraceFlagsTableManagement": 0,
+      "mfCASTraceFlagsTaskControl": 0,
+      "mfCASTraceMaxSize": 0,
+      "mfCASTraceTableSize": 341,
+      "mfDateTimeStatusChanged": "2026-11-18T21:53:29Z",
+      "mfESEnableNotRespondingScript": 0,
+      "mfESEnableStartScript": 0,
+      "mfESEnableStopScript": 0,
+      "mfESRetries": 1,
+      "mfMarkedForDelete": 0,
+      "mfServerLocal": "N",
+      "mfServerStatus": "Stopped",
+      "mfServerType": "MFES",
+      "mfVerifyMessage": "Verify request \"casverify -rAMORT64 -fju -af -e101 -s:c -m127.0.0.1:86 -vi -z\" issued by admin ID \"SYSAD\" under system ID \"\" with ES ID \"SYSAD\" pending...",
+      "mfVerifyOutput": {
+        "max_return_code": 101,
+        "max_severity": 2,
+        "messages": [],
+        "stage_results": [
+          {
+            "id": 101,
+            "message": "See step 6 (Setup configuration area) for details",
+            "message_id": "CASCV0001I",
+            "name": "ES Configuration",
+            "severity": 2,
+            "status": "complete",
+            "step_focus": 6,
+            "steps": [
+              {
+                "name": "Setup configuration block",
+                "severity": 1,
+                "step_number": 1,
+                "step_results": [
+                  {
+                    "message": "Successfully setup Configuration Block",
+                    "message_id": "CASCV0021I",
+                    "severity": 1
+                  }
+                ]
+              },
+              {
+                "name": "Validate product directory",
+                "severity": 1,
+                "step_number": 2,
+                "step_results": [
+                  {
+                    "message": "Environment variable \"COBDIR\" is set to \"C:\\RocketSoftware\\ED\\;C:\\RocketSoftware\\ED\\;\"",
+                    "message_id": "CASCV0046I",
+                    "severity": 1
+                  }
+                ]
+              },
+              {
+                "name": "MFDS bind",
+                "severity": 1,
+                "step_number": 3,
+                "step_results": [
+                  {
+                    "message": "Retrieving ES configuration from MFDS (127.0.0.1:86)",
+                    "message_id": "CASSI4005I",
+                    "severity": 1
+                  }
+                ]
+              },
+              {
+                "name": "Get region configuration",
+                "severity": 1,
+                "step_number": 4,
+                "step_results": [
+                  {
+                    "message": "Successfully retrieved configuration from MFDS",
+                    "message_id": "CASCV0023I",
+                    "severity": 1
+                  }
+                ]
+              },
+              {
+                "name": "Validate bitism",
+                "severity": 1,
+                "step_number": 5,
+                "step_results": [
+                  {
+                    "message": "Region running in 64 bit mode",
+                    "message_id": "CASSI0012I",
+                    "severity": 1
+                  }
+                ]
+              },
+              {
+                "name": "Setup configuration area",
+                "severity": 2,
+                "step_number": 6,
+                "step_results": [
+                  {
+                    "message": "System directory is not set. Using default location",
+                    "message_id": "CASCV0025W",
+                    "severity": 2
+                  },
+                  {
+                    "message": "No environment block found",
+                    "message_id": "CASCV0029W",
+                    "severity": 2
+                  },
+                  {
+                    "message": "Verifying folder-only path: \"C:\\WINDOWS\\system32\\config\\systemprofile\\Documents\\Rocket Software User\\Enterprise Developer\\WORKAREA\\AMORT64\"",
+                    "message_id": "CASCV0033I",
+                    "severity": 1
+                  },
+                  {
+                    "message": "\"C:\\WINDOWS\\system32\\config\\systemprofile\\Documents\\Rocket Software User\\Enterprise Developer\\WORKAREA\\AMORT64\" has write permissions",
+                    "message_id": "CASCV0044I",
+                    "severity": 1
+                  },
+                  {
+                    "message": "\"C:\\WINDOWS\\system32\\config\\systemprofile\\Documents\\Rocket Software User\\Enterprise Developer\\WORKAREA\\AMORT64\" has read permissions",
+                    "message_id": "CASCV0044I",
+                    "severity": 1
+                  }
+                ]
+              },
+              {
+                "name": "Setup configuration manager",
+                "severity": 1,
+                "step_number": 7,
+                "step_results": [
+                  {
+                    "message": "Nothing set for region mfConfigManagerData. Using default configuration",
+                    "message_id": "CASCV0031I",
+                    "severity": 1
+                  },
+                  {
+                    "message": "Configuration Store has setup successfully",
+                    "message_id": "CASCV0032I",
+                    "severity": 1
+                  }
+                ]
+              },
+              {
+                "name": "Validate region diagnostics",
+                "severity": 1,
+                "step_number": 8,
+                "step_results": []
+              },
+              {
+                "name": "Initialize casmfdbfh",
+                "severity": 1,
+                "step_number": 9,
+                "step_results": []
+              },
+              {
+                "name": "OpenTelemetry support",
+                "severity": 1,
+                "step_number": 10,
+                "step_results": [
+                  {
+                    "message": "OpenTelemetry support is not configured",
+                    "message_id": "CASSI9055I",
+                    "severity": 1
+                  }
+                ]
+              },
+              {
+                "name": "Check production",
+                "severity": 1,
+                "step_number": 11,
+                "step_results": []
+              },
+              {
+                "name": "Initialize default users",
+                "severity": 1,
+                "step_number": 12,
+                "step_results": []
+              }
+            ]
+          }
+        ],
+        "version": 3
+      },
+      "mfVerifyStatus": "Completed",
+      "mfCommsProcessList": [
+        {
+          "CN": "AMORT64-1",
+          "mfUID": "c53169cb-a016-4675-a4e0-95111bd5dd75",
+          "mfAutoStart": 1,
+          "mfEndpoint": "tcp:172.19.114.158:50036",
+          "mfEndpointMulti": [
+            "tcp:172.19.114.158:50036",
+            "tcp:10.0.0.248:50036",
+            "tcp:[fe80::a4aa:50a9:c729:fbb7]:50036",
+            "tcp:[fe80::4c86:1976:6507:5a2]:50036",
+            "tcp:[2601:4c3:8100:4975:a091:2e6:fde4:ed98]:50036",
+            "tcp:[2601:4c3:8100:4975::602a]:50036",
+            "tcp:[2601:4c3:8100:4975:6793:29df:5def:3ca4]:50036"
+          ],
+          "mfInstance": 1,
+          "mfListenerCount": 2,
+          "mfPID": "process 18248",
+          "mfRequestedEndpoint": "tcp:*:*",
+          "mfRequestedEndpointMulti": [
+            "tcp:*:*"
+          ],
+          "mfServerStatus": "Stopped",
+          "mfServerUID": "a6a18c80-f833-4e76-918e-7222cc845705",
+          "mfSSLAllowCertCNIPMismatch": "No",
+          "mfSSLAllowNULLCipher": "No",
+          "mfSSLCheckCertPublishersRevocation": "No",
+          "mfSSLCheckCertRevocation": "No",
+          "mfSSLClientOption": "All",
+          "mfSSLHonorServerCipherList": "No",
+          "mfSSLMaxKeyLength": 0,
+          "mfTLSDHMinimumGroupSize": 0,
+          "mfTLSMiddleBoxCompatibilityMode": "No",
+          "mfListenerList": [
+            {
+              "CN": "Web Services and J2EE",
+              "mfUID": "68625a1a-b08f-4cbd-b551-caf29ec9d68b",
+              "description": "SOAP/REST Web Services and J2EE",
+              "mfConfigManagerData": {},
+              "mfConnector": "mfcs-mp",
+              "mfEndpoint": "tcp:172.19.114.158:9103",
+              "mfEndpointMulti": [
+                "tcp:172.19.114.158:9103",
+                "tcp:10.0.0.248:9103",
+                "tcp:[fe80::a4aa:50a9:c729:fbb7]:9103",
+                "tcp:[fe80::4c86:1976:6507:5a2]:9103",
+                "tcp:[2601:4c3:8100:4975:a091:2e6:fde4:ed98]:9103",
+                "tcp:[2601:4c3:8100:4975::602a]:9103",
+                "tcp:[2601:4c3:8100:4975:6793:29df:5def:3ca4]:9103"
+              ],
+              "mfListenerStatus": "Stopped",
+              "mfParentUID": "c53169cb-a016-4675-a4e0-95111bd5dd75",
+              "mfRequestedEndpoint": "tcp:*:9103",
+              "mfRequestedEndpointMulti": [
+                "tcp:*:9103"
+              ],
+              "mfServerUID": "a6a18c80-f833-4e76-918e-7222cc845705",
+              "mfSSLAllowCertCNIPMismatch": "No",
+              "mfSSLAllowNULLCipher": "No",
+              "mfSSLCheckCertPublishersRevocation": "No",
+              "mfSSLCheckCertRevocation": "No",
+              "mfSSLClientOption": "All",
+              "mfSSLHonorServerCipherList": "No",
+              "mfSSLMaxKeyLength": 0,
+              "mfTLSDHMinimumGroupSize": 0,
+              "mfTLSMiddleBoxCompatibilityMode": "No"
+            },
+            {
+              "CN": "Web",
+              "mfUID": "2aed525b-c765-471d-b7f7-11b4635d6f21",
+              "description": "Basic HTTP web server",
+              "mfConfig": "[virtual paths]\r\ncgi=<ES>/bin\r\nuploads=<ES>/deploy\r\ndocs=<ES>/help\r\n\r\n[allow]\r\ncgi=mfdeploy.exe\r\nuploads=*.txt *.car *.wsdl\r\n",
+              "mfConfigManagerData": {},
+              "mfConnector": "http-switch",
+              "mfEndpoint": "tcp:172.19.114.158:50038",
+              "mfEndpointMulti": [
+                "tcp:172.19.114.158:50038",
+                "tcp:10.0.0.248:50038",
+                "tcp:[fe80::a4aa:50a9:c729:fbb7]:50038",
+                "tcp:[fe80::4c86:1976:6507:5a2]:50038",
+                "tcp:[2601:4c3:8100:4975:a091:2e6:fde4:ed98]:50038",
+                "tcp:[2601:4c3:8100:4975::602a]:50038",
+                "tcp:[2601:4c3:8100:4975:6793:29df:5def:3ca4]:50038"
+              ],
+              "mfListenerStatus": "Stopped",
+              "mfParentUID": "c53169cb-a016-4675-a4e0-95111bd5dd75",
+              "mfRequestedEndpoint": "tcp:*:*",
+              "mfRequestedEndpointMulti": [
+                "tcp:*:*"
+              ],
+              "mfServerUID": "a6a18c80-f833-4e76-918e-7222cc845705",
+              "mfSSLAllowCertCNIPMismatch": "No",
+              "mfSSLAllowNULLCipher": "No",
+              "mfSSLCheckCertPublishersRevocation": "No",
+              "mfSSLCheckCertRevocation": "No",
+              "mfSSLClientOption": "All",
+              "mfSSLHonorServerCipherList": "No",
+              "mfSSLMaxKeyLength": 0,
+              "mfTLSDHMinimumGroupSize": 0,
+              "mfTLSMiddleBoxCompatibilityMode": "No"
+            }
+          ]
+        }
+      ],
+      "mfServiceList": [
+        {
+          "CN": "Deployer",
+          "mfUID": "b9a6d39b-2051-4e46-a0ca-e180801be55b",
+          "description": "Deployment file-upload service",
+          "mfConfig": "[MF client]\r\nscheme=http\r\nURL=/cgi/mfdeploy.exe/uploads\r\naccept=application/x-zip-compressed\r\n\r\n[destination]\r\nlistener=Web Services and J2EE\r\n",
+          "mfBuildVersion": 0,
+          "mfListenerUID": "2aed525b-c765-471d-b7f7-11b4635d6f21",
+          "mfLogMode": "Off",
+          "mfMajorVersion": 1,
+          "mfMinorVersion": 0,
+          "mfSearchOrder": 0,
+          "mfServerUID": "a6a18c80-f833-4e76-918e-7222cc845705",
+          "mfServiceClass": "MF deployment",
+          "mfServiceStatus": "Available",
+          "mfTRMode": "Unknown"
+        },
+        {
+          "CN": "ES",
+          "mfUID": "a45a5e75-2513-4526-ae24-90992c51cd1a",
+          "description": "ES utility service",
+          "mfBuildVersion": 0,
+          "mfListenerUID": "68625a1a-b08f-4cbd-b551-caf29ec9d68b",
+          "mfLogMode": "Off",
+          "mfMajorVersion": 1,
+          "mfMinorVersion": 0,
+          "mfSearchOrder": 0,
+          "mfServerUID": "a6a18c80-f833-4e76-918e-7222cc845705",
+          "mfServiceClass": "MF ES",
+          "mfServiceStatus": "Available",
+          "mfTRMode": "Unknown"
+        },
+        {
+          "CN": "/finance/AmortService/1.0#AmortInfo",
+          "mfUID": "3c34c40d-1981-4c5a-94df-a2c7b4a85e2b",
+          "description": "created 12:22:49 PM Wed 2026-11-11 from AmortService.DBh9IGyD/AmortService.car",
+          "mfConfig": "[response headers]\nAccess-Control-Allow-Credentials=false\n",
+          "mfBuildVersion": 0,
+          "mfHandlerUID": "28eee566-9d91-4dd7-8e64-9a7e9f734c99",
+          "mfListenerUID": "68625a1a-b08f-4cbd-b551-caf29ec9d68b",
+          "mfLogMode": "Off",
+          "mfMajorVersion": 1,
+          "mfMinorVersion": 0,
+          "mfPackageUID": "f36ddec8-c1ce-45aa-a9e9-316052eea308",
+          "mfSearchOrder": 1,
+          "mfServerUID": "a6a18c80-f833-4e76-918e-7222cc845705",
+          "mfServiceStatus": "Available",
+          "mfTRMode": "Application"
+        }
+      ],
+      "mfPackageList": [
+        {
+          "CN": "/finance/AmortService/1.0",
+          "mfUID": "f36ddec8-c1ce-45aa-a9e9-316052eea308",
+          "description": "created 12:22:49 PM Wed 2026-11-11 from AmortService.DBh9IGyD/AmortService.car",
+          "buildVersion": 0,
+          "majorVersion": 1,
+          "mfIDT": "C:\\RocketSoftware\\ED\\deploy\\AmortService.DBh9IGyD/AmortService.idt",
+          "mfIDTResident": "N",
+          "mfPackagePath": "C:\\Users\\mbleistein\\workspaces\\bankdemojava\\LoanAmortService\\bin",
+          "mfPackageStatus": "Available",
+          "mfServerUID": "a6a18c80-f833-4e76-918e-7222cc845705",
+          "minorVersion": 0
+        }
+      ],
+      "mfHandlerList": [
+        {
+          "CN": "MFRHBINP",
+          "mfUID": "5a975d66-8422-401c-aec4-b8fb925208bd",
+          "description": "Handles J2EE requests",
+          "mfHandlerStatus": "Enabled",
+          "mfServerUID": "a6a18c80-f833-4e76-918e-7222cc845705"
+        },
+        {
+          "CN": "MFRHSOAP",
+          "mfUID": "d5e823ac-bd38-44fc-b406-7e4fe431fe39",
+          "description": "Handles SOAP requests",
+          "mfHandlerStatus": "Enabled",
+          "mfServerUID": "a6a18c80-f833-4e76-918e-7222cc845705"
+        },
+        {
+          "CN": "MFRHJCL",
+          "mfUID": "e84a7e9b-a122-4486-841a-014e83fe835d",
+          "description": "Handles batch requests",
+          "mfHandlerStatus": "Enabled",
+          "mfServerUID": "a6a18c80-f833-4e76-918e-7222cc845705"
+        },
+        {
+          "CN": "MFRHJSON",
+          "mfUID": "28eee566-9d91-4dd7-8e64-9a7e9f734c99",
+          "description": "Handles REST requests",
+          "mfHandlerStatus": "Enabled",
+          "mfServerUID": "a6a18c80-f833-4e76-918e-7222cc845705"
+        }
+      ],
+      "mfXRMList": [],
+      "mfJESInitiatorList": [],
+      "mfJESPrinterList": [],
+      "mfIMSMPRList": [],
+      "mfMQListenerList": []
+    },
+    {
+      "CN": "JBANKJCL",
+      "mfUID": "be2b9e89-b848-468e-8cd2-b3db0f15115e",
+      "description": "Sample server for BANKDEMO application",
+      "mfError": "CASST0001I Server manager termination completed successfully 16:53:04",
+      "mfStatusHistory": "MDS3801I Server started successfully... 15:09:05 11/18/26\r\nMDS1002I Server startup query from PID 12388 using ES ID \"SYSAD\" under system ID \"mbleistein\"... 16:52:52 11/18/26\r\nMDS3801I Server started successfully... 16:52:55 11/18/26\r\nML5019I Server marked as stopped... 16:53:05 11/18/26\r\nCASST0001I Server manager termination completed successfully 16:53:04",
+      "mfCAS64Bit": 1,
+      "mfConfig": "[ES-Environment]\nCLASSBASE=c:\\rocketsoftware\\ED\\bin64\nEXTJARS=C:\\Users\\mbleistein\\workspaces\\bankdemoJava\\externalJars\nESP=C:\\Users\\mbleistein\\workspaces\\bankdemoJava\\BankdemoVSAMAscii\\system\nBANKROOT=C:\\Users\\mbleistein\\workspaces\\bankdemojava\\BankdemoVSAMAscii\nPYTHONPATH=c:\\rocketsoftware\\ED\\binpy\\esos.zip;c:\\rocketsoftware\\ED\\binpy\\zoautil_py.zip\nPATH=c:\\rocketsoftware\\ED\\AdoptOpenJDK\\lib\\server;C:\\Users\\mbleistein\\workspaces\\BankdemoAll\\.venv\\Scripts;$PATH\nCLASSPATH=$ESP\\loadlib\\coboljvm-java-classes.jar;$CLASSBASE\\esjos.jar;$CLASSBASE\\mfcobol.jar;$CLASSBASE\\mfcobolrts.jar;$EXTJARS\\pdfbox-io-3.0.8.jar;$EXTJARS\\pdfbox-3.0.8.jar;$EXTJARS\\fontbox-3.0.8.jar;$EXTJARS\\jackson-annotations-2.22.jar;$EXTJARS\\jackson-core-2.22.3.jar;$EXTJARS\\jackson-databind-2.22.2.jar;$EXTJARS\\commons-logging-1.4.0.jar\nJAVA_TOOL_OPTIONS=-agentlib:jdwp=transport=dt_socket,server=n,suspend=y,address=8000\n#ES_DDBG_PORT_RANGE=9010-9020",
+      "mfCASIMSEnabled": 0,
+      "mfCASPLIEnabled": 1,
+      "mfCASMTOEnabled": 1,
+      "mfCASHSFEnabled": 0,
+      "mfCASBatchEnabled": 1,
+      "mfMQLEnabled": 0,
+      "mfCASAuxiliaryTrace": 1,
+      "mfCASCICSEZASOKET": 0,
+      "mfCASCICSPersonality": 1,
+      "mfCASCICSSIT": "CBLVSAM",
+      "mfCASColdStartTrace": 1,
+      "mfCASConsoleLogSize": 0,
+      "mfCASDumpOnAbend": 1,
+      "mfCASEventLogError": 0,
+      "mfCASEventLogInformational": 0,
+      "mfCASEventLogSevere": 0,
+      "mfCASEventLogWarning": 0,
+      "mfCASHSFCreateJCLFileRecords": 0,
+      "mfCASHSFMaxDisplayRecords": 256,
+      "mfCASHSFMaxFileSize": 0,
+      "mfCASHSFWriteToDisk": 0,
+      "mfCASIMSCodesetBias": "A",
+      "mfCASIMSDBDataCompression": 1,
+      "mfCASIMSDBDumpOnDeadlock": 0,
+      "mfCASIMSDBDumpOnLockTimeout": 0,
+      "mfCASIMSDBIRLMLocking": 0,
+      "mfCASIMSDBKeyCompression": 1,
+      "mfCASIMSDBLockedResourceTimeout": 30,
+      "mfCASIMSDBRollforwardRecovery": 0,
+      "mfCASIMSDefaultMQName": 1,
+      "mfCASIMSKeypointFrequency": 64,
+      "mfCASIMSMFSAttributeBias": "B",
+      "mfCASIMSMFSNullChar": "x'1A'",
+      "mfCASIMSTMMQBufferCount": 2,
+      "mfCASIMSTMMQColdStart": "N",
+      "mfCASIMSTMMQMaxBlocks": 32,
+      "mfCASIMSTMMQPersistColdStart": 0,
+      "mfCASIMSTMTransThreshold": 0,
+      "mfCASIMSTrailingSpace": 1,
+      "mfCASJCLALLOCLOC": "$ESP\\data",
+      "mfCASJCLPATH": "$ESP\\loadlib;$ESP\\sysloadlib",
+      "mfCASJCLSYSPROCLIB": "SYS1.PROCLIB",
+      "mfCASLocalTraceSize": 341,
+      "mfCASMFSYSCAT": "$ESP\\catalog\\CATALOG.DAT",
+      "mfCASPerformanceMonitor": 0,
+      "mfCASPurgeLogs": 0,
+      "mfCASRemoteDebug": 1,
+      "mfCASShMemCushion": 32,
+      "mfCASShMemPages": 512,
+      "mfCASShowConsole": 0,
+      "mfCASSICount": 2,
+      "mfCASStartOnSystemStart": 0,
+      "mfCASSysDir": "$ESP\\LOGS",
+      "mfCASTraceFlagsApplication": 1,
+      "mfCASTraceFlagsApplicationContainer": 0,
+      "mfCASTraceFlagsCommunications": 0,
+      "mfCASTraceFlagsExit": 0,
+      "mfCASTraceFlagsRequestHandler": 0,
+      "mfCASTraceFlagsRMInterface": 0,
+      "mfCASTraceFlagsStorageControl": 0,
+      "mfCASTraceFlagsTableManagement": 0,
+      "mfCASTraceFlagsTaskControl": 1,
+      "mfCASTraceMaxSize": 0,
+      "mfCASTraceTableSize": 341,
+      "mfCASTXFILEP": "$ESP\\catalog\\Data",
+      "mfCASTXMAPP": "$ESP\\loadlib;$ESP\\sysloadlib",
+      "mfCASTXRDTP": "$ESP\\rdef",
+      "mfCASTXTRANP": "$ESP\\loadlib;$ESP\\sysloadlib",
+      "mfDateTimeStatusChanged": "2026-11-18T21:53:05Z",
+      "mfESEnableNotRespondingScript": 0,
+      "mfESEnableStartScript": 0,
+      "mfESEnableStopScript": 0,
+      "mfESRetries": 1,
+      "mfMarkedForDelete": 0,
+      "mfServerLocal": "N",
+      "mfServerStatus": "Stopped",
+      "mfServerType": "MFES",
+      "mfVerifyStatus": "Not Run",
+      "mfCommsProcessList": [
+        {
+          "CN": "JBANKJCL1",
+          "mfUID": "4be2e546-5e8e-468c-b98e-09458b625a6e",
+          "mfConfig": "[soap]\r\nregion=BANKDEMO\r\n",
+          "mfAutoStart": 1,
+          "mfEndpoint": "tcp:172.19.114.158:59049",
+          "mfEndpointMulti": [
+            "tcp:172.19.114.158:59049",
+            "tcp:10.0.0.248:59049",
+            "tcp:[fe80::a4aa:50a9:c729:fbb7]:59049",
+            "tcp:[fe80::4c86:1976:6507:5a2]:59049",
+            "tcp:[2601:4c3:8100:4975:fc03:567:af84:8409]:59049",
+            "tcp:[2601:4c3:8100:4975::602a]:59049",
+            "tcp:[2601:4c3:8100:4975:6793:29df:5def:3ca4]:59049"
+          ],
+          "mfInstance": 1,
+          "mfListenerCount": 3,
+          "mfPID": "process 16960",
+          "mfRequestedEndpoint": "tcp:*:*",
+          "mfRequestedEndpointMulti": [
+            "tcp:*:*"
+          ],
+          "mfServerStatus": "Stopped",
+          "mfServerUID": "be2b9e89-b848-468e-8cd2-b3db0f15115e",
+          "mfSSLAllowCertCNIPMismatch": "No",
+          "mfSSLAllowNULLCipher": "No",
+          "mfSSLCheckCertPublishersRevocation": "No",
+          "mfSSLCheckCertRevocation": "No",
+          "mfSSLClientOption": "All",
+          "mfSSLHonorServerCipherList": "No",
+          "mfSSLMaxKeyLength": 0,
+          "mfTLSDHMinimumGroupSize": 0,
+          "mfTLSMiddleBoxCompatibilityMode": "No",
+          "mfListenerList": [
+            {
+              "CN": "Web Services and J2EE",
+              "mfUID": "38e9ad8f-9868-43f4-8fc9-5970c15b1dc3",
+              "description": "SOAP/REST Web Services and J2EE",
+              "mfConfigManagerData": {},
+              "mfConnector": "mfcs-mp",
+              "mfEndpoint": "tcp:172.19.114.158:9003",
+              "mfEndpointMulti": [
+                "tcp:172.19.114.158:9003",
+                "tcp:10.0.0.248:9003",
+                "tcp:[fe80::a4aa:50a9:c729:fbb7]:9003",
+                "tcp:[fe80::4c86:1976:6507:5a2]:9003",
+                "tcp:[2601:4c3:8100:4975:fc03:567:af84:8409]:9003",
+                "tcp:[2601:4c3:8100:4975::602a]:9003",
+                "tcp:[2601:4c3:8100:4975:6793:29df:5def:3ca4]:9003"
+              ],
+              "mfListenerStatus": "Stopped",
+              "mfParentUID": "4be2e546-5e8e-468c-b98e-09458b625a6e",
+              "mfRequestedEndpoint": "tcp:*:9003",
+              "mfRequestedEndpointMulti": [
+                "tcp:*:9003"
+              ],
+              "mfServerUID": "be2b9e89-b848-468e-8cd2-b3db0f15115e",
+              "mfSSLAllowCertCNIPMismatch": "No",
+              "mfSSLAllowNULLCipher": "No",
+              "mfSSLCheckCertPublishersRevocation": "No",
+              "mfSSLCheckCertRevocation": "No",
+              "mfSSLClientOption": "All",
+              "mfSSLHonorServerCipherList": "No",
+              "mfSSLMaxKeyLength": 0,
+              "mfTLSDHMinimumGroupSize": 0,
+              "mfTLSMiddleBoxCompatibilityMode": "No"
+            },
+            {
+              "CN": "Web",
+              "mfUID": "11eb1b7c-6c6f-4285-80d2-45c9f5ae8ba6",
+              "description": "Basic HTTP web server",
+              "mfConfig": "[virtual paths]\r\ncgi=<ES>/bin\r\nuploads=<ES>/deploy\r\ndocs=<ES>/help\r\n\r\n[allow]\r\ncgi=mfdeploy.exe\r\nuploads=*.txt *.car *.wsdl\r\n",
+              "mfConnector": "http-switch",
+              "mfEndpoint": "tcp:172.19.114.158:59051",
+              "mfEndpointMulti": [
+                "tcp:172.19.114.158:59051",
+                "tcp:10.0.0.248:59051",
+                "tcp:[fe80::a4aa:50a9:c729:fbb7]:59051",
+                "tcp:[fe80::4c86:1976:6507:5a2]:59051",
+                "tcp:[2601:4c3:8100:4975:fc03:567:af84:8409]:59051",
+                "tcp:[2601:4c3:8100:4975::602a]:59051",
+                "tcp:[2601:4c3:8100:4975:6793:29df:5def:3ca4]:59051"
+              ],
+              "mfListenerStatus": "Stopped",
+              "mfParentUID": "4be2e546-5e8e-468c-b98e-09458b625a6e",
+              "mfRequestedEndpoint": "tcp:*:*",
+              "mfRequestedEndpointMulti": [
+                "tcp:*:*"
+              ],
+              "mfServerUID": "be2b9e89-b848-468e-8cd2-b3db0f15115e",
+              "mfSSLAllowCertCNIPMismatch": "No",
+              "mfSSLAllowNULLCipher": "No",
+              "mfSSLCheckCertPublishersRevocation": "No",
+              "mfSSLCheckCertRevocation": "No",
+              "mfSSLClientOption": "All",
+              "mfSSLHonorServerCipherList": "No",
+              "mfSSLMaxKeyLength": 0,
+              "mfTLSDHMinimumGroupSize": 0,
+              "mfTLSMiddleBoxCompatibilityMode": "No"
+            },
+            {
+              "CN": "TN3270",
+              "mfUID": "c3a6a768-fc8b-4e91-b60c-ec12208dfb17",
+              "description": "Default TN3270 listener",
+              "mfConfigManagerData": {},
+              "mfConnector": "tn3270",
+              "mfEndpoint": "tcp:172.19.114.158:9005",
+              "mfEndpointMulti": [
+                "tcp:172.19.114.158:9005",
+                "tcp:10.0.0.248:9005",
+                "tcp:[fe80::a4aa:50a9:c729:fbb7]:9005",
+                "tcp:[fe80::4c86:1976:6507:5a2]:9005",
+                "tcp:[2601:4c3:8100:4975:fc03:567:af84:8409]:9005",
+                "tcp:[2601:4c3:8100:4975::602a]:9005",
+                "tcp:[2601:4c3:8100:4975:6793:29df:5def:3ca4]:9005"
+              ],
+              "mfListenerStatus": "Stopped",
+              "mfParentUID": "4be2e546-5e8e-468c-b98e-09458b625a6e",
+              "mfRequestedEndpoint": "tcp:*:9005",
+              "mfRequestedEndpointMulti": [
+                "tcp:*:9005"
+              ],
+              "mfServerUID": "be2b9e89-b848-468e-8cd2-b3db0f15115e",
+              "mfSSLAllowCertCNIPMismatch": "No",
+              "mfSSLAllowNULLCipher": "No",
+              "mfSSLCheckCertPublishersRevocation": "No",
+              "mfSSLCheckCertRevocation": "No",
+              "mfSSLClientOption": "All",
+              "mfSSLHonorServerCipherList": "No",
+              "mfSSLMaxKeyLength": 0,
+              "mfTLSDHMinimumGroupSize": 0,
+              "mfTLSMiddleBoxCompatibilityMode": "No"
+            }
+          ]
+        }
+      ],
+      "mfServiceList": [
+        {
+          "CN": "Deployer",
+          "mfUID": "589b3bdb-e2dc-49e8-9d25-75cdc2e70ffc",
+          "description": "Deployment file-upload service",
+          "mfError": "OK",
+          "mfConfig": "[MF client]\r\nscheme=http\r\nURL=/cgi/mfdeploy.exe/uploads\r\naccept=application/x-zip-compressed\r\n\r\n[destination]\r\nlistener=Web Services and J2EE\r\n",
+          "mfBuildVersion": 0,
+          "mfListenerUID": "11eb1b7c-6c6f-4285-80d2-45c9f5ae8ba6",
+          "mfLogMode": "Off",
+          "mfMajorVersion": 1,
+          "mfMinorVersion": 0,
+          "mfSearchOrder": 1,
+          "mfServerUID": "be2b9e89-b848-468e-8cd2-b3db0f15115e",
+          "mfServiceClass": "MF deployment",
+          "mfServiceStatus": "Available",
+          "mfTRMode": "Unknown"
+        },
+        {
+          "CN": "ES",
+          "mfUID": "1ffe1683-930f-4991-82c6-53acb3957fc5",
+          "description": "ES utility service",
+          "mfError": "OK",
+          "mfBuildVersion": 0,
+          "mfListenerUID": "38e9ad8f-9868-43f4-8fc9-5970c15b1dc3",
+          "mfLogMode": "Off",
+          "mfMajorVersion": 1,
+          "mfMinorVersion": 0,
+          "mfSearchOrder": 1,
+          "mfServerUID": "be2b9e89-b848-468e-8cd2-b3db0f15115e",
+          "mfServiceClass": "MF ES",
+          "mfServiceStatus": "Available",
+          "mfTRMode": "Unknown"
+        },
+        {
+          "CN": "CICS",
+          "mfUID": "51c9639f-355e-4516-81c5-c59904f222f5",
+          "description": "CICS utility service",
+          "mfError": "OK",
+          "mfBuildVersion": 0,
+          "mfListenerUID": "38e9ad8f-9868-43f4-8fc9-5970c15b1dc3",
+          "mfLogMode": "Off",
+          "mfMajorVersion": 1,
+          "mfMinorVersion": 0,
+          "mfSearchOrder": 1,
+          "mfServerUID": "be2b9e89-b848-468e-8cd2-b3db0f15115e",
+          "mfServiceClass": "MF CICS",
+          "mfServiceStatus": "Available",
+          "mfTRMode": "Unknown"
+        },
+        {
+          "CN": "JES",
+          "mfUID": "6211fa6c-90f9-4328-8f4c-8021fc7e6e05",
+          "description": "Job Entry Subsystem service",
+          "mfError": "OK",
+          "mfBuildVersion": 0,
+          "mfListenerUID": "38e9ad8f-9868-43f4-8fc9-5970c15b1dc3",
+          "mfLogMode": "Off",
+          "mfMajorVersion": 1,
+          "mfMinorVersion": 0,
+          "mfSearchOrder": 1,
+          "mfServerUID": "be2b9e89-b848-468e-8cd2-b3db0f15115e",
+          "mfServiceClass": "MF JES",
+          "mfServiceStatus": "Available",
+          "mfTRMode": "Unknown"
+        }
+      ],
+      "mfPackageList": [],
+      "mfHandlerList": [
+        {
+          "CN": "MFRHJSON",
+          "mfUID": "14af9ce3-89c8-489c-ab70-7427a9e797e5",
+          "description": "Handles REST requests",
+          "mfHandlerStatus": "Enabled",
+          "mfServerUID": "be2b9e89-b848-468e-8cd2-b3db0f15115e"
+        },
+        {
+          "CN": "MFRHBINP",
+          "mfUID": "cc5162d9-9852-4803-9b3a-38680a52f893",
+          "description": "Handles J2EE requests",
+          "mfHandlerStatus": "Enabled",
+          "mfServerUID": "be2b9e89-b848-468e-8cd2-b3db0f15115e"
+        },
+        {
+          "CN": "MFRHSOAP",
+          "mfUID": "6b49f930-f22d-45c7-aa1a-75fda92f6948",
+          "description": "Handles SOAP requests",
+          "mfHandlerStatus": "Enabled",
+          "mfServerUID": "be2b9e89-b848-468e-8cd2-b3db0f15115e"
+        },
+        {
+          "CN": "MFRHJCL",
+          "mfUID": "f1465054-0fa5-4b16-9967-e9554a86edcc",
+          "description": "Handles batch requests",
+          "mfHandlerStatus": "Enabled",
+          "mfServerUID": "be2b9e89-b848-468e-8cd2-b3db0f15115e"
+        }
+      ],
+      "mfXRMList": [],
+      "mfJESInitiatorList": [
+        {
+          "CN": "INITA",
+          "mfUID": "36a5d2df-50a6-4afc-a509-fd7c8d635c4c",
+          "mfJESInitiatorClass": "A",
+          "mfJESInitiatorStatus": "Disabled",
+          "mfServerUID": "be2b9e89-b848-468e-8cd2-b3db0f15115e"
+        }
+      ],
+      "mfJESPrinterList": [],
+      "mfIMSMPRList": [],
+      "mfMQListenerList": []
+    }
+  ]
+}

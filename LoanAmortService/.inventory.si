@@ -1,0 +1,11 @@
+<?xml version="1.0" encoding="ASCII"?>
+<ImtkSi xmlns="http://xml.microfocus.com/schema/imtksi/v1.0/mfimtksi.xsd">
+  <restWebServiceMapping mappingName="AmortService">
+    <restWebServiceProperties endpointUrl="http://localhost:9103" wsClientOutputDir="" basePath="/finance" version="1.0">
+      <deploymentServer deployerAddress="0.0.0.0:0" deployerName="Deployer" enterpriseServerRuntimeEnvironmentEnabled="false" serverName="REST64X" serviceName="AmortService" transactionManagement="applicationManaged">
+        <security prompt="false"/>
+      </deploymentServer>
+      <applicationFiles deployedApplicationPath="/home/mabuka/projects/bankdemoJavaLinux/LoanAmortService/bin" fileStatus="deployed"/>
+    </restWebServiceProperties>
+  </restWebServiceMapping>
+</ImtkSi>

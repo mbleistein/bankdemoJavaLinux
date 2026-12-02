@@ -1,0 +1,53 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<project xsi:schemaLocation="" xmlns:xsi="http://www.w3.org/2001/XMLSchema-instance" name="coboljvm-pdf" uuid="6dc353c3-cde6-40dc-9531-bbee9b2c29bf" version="6.0">
+   <settings>
+      <build-precedence-paths>
+         <path enabled="true" name="/coboljvm-pdf/src" type="mfpath"/>
+      </build-precedence-paths>
+      <dependent-projects/>
+      <copybook-paths>
+         <path enabled="true" name="/coboljvm-pdf" type="mfpath"/>
+         <path enabled="true" name="/coboljvm-pdf/src" type="mfpath"/>
+         <path enabled="false" name="/coboljvm-pdf/src/com" type="mfpath"/>
+         <path enabled="false" name="/coboljvm-pdf/src/com/amcpresales" type="mfpath"/>
+         <path enabled="false" name="/coboljvm-pdf/target" type="mfpath"/>
+         <path enabled="false" name="/coboljvm-pdf/target/generated-sources" type="mfpath"/>
+         <path enabled="false" name="/coboljvm-pdf/target/generated-sources/annotations" type="mfpath"/>
+         <path enabled="false" name="/coboljvm-pdf/target/maven-archiver" type="mfpath"/>
+         <path enabled="false" name="/coboljvm-pdf/target/maven-status" type="mfpath"/>
+         <path enabled="false" name="/coboljvm-pdf/target/maven-status/maven-compiler-plugin" type="mfpath"/>
+         <path enabled="false" name="/coboljvm-pdf/target/maven-status/maven-compiler-plugin/compile" type="mfpath"/>
+         <path enabled="false" name="/coboljvm-pdf/target/maven-status/maven-compiler-plugin/compile/default-compile" type="mfpath"/>
+         <path enabled="false" name="/coboljvm-pdf/externalJars" type="mfpath"/>
+      </copybook-paths>
+      <configurations default="New Configuration" linkedWith="2017">
+         <configuration commonDirectivesConfigData="" commonDirectivesState="hybrid" description="New Configuration" type="jvm">
+            <targetdir name=".bin"/>
+         </configuration>
+      </configurations>
+      <extra-resource-files/>
+   </settings>
+   <files>
+      <filetype type="cobol">
+         <file compile="true" path="src/com/amcpresales/TestPDFBox.cbl"/>
+         <file compile="true" path="src/com/amcpresales/PDF.cbl"/>
+      </filetype>
+      <filetype type="cobol.copybook"/>
+      <filetype type="rocket.commondirectives">
+         <file compile="true" path="target/classes/META-INF/MANIFEST.MF"/>
+      </filetype>
+      <folders>
+         <folder compile="true" path="src/com/amcpresales"/>
+         <folder compile="true" path="C::/Users/mbleistein/workspaces/bankdemoJava"/>
+         <folder compile="true" path="C::/Users/mbleistein"/>
+         <folder compile="true" path="target/classes/com/amcpresales/CobolJVMPDF"/>
+         <folder compile="true" path="C::/Users"/>
+         <folder compile="true" path="C::/Users/mbleistein/workspaces"/>
+         <folder compile="true" path="src/com/amcpresales/CobolJVMPDF"/>
+         <folder compile="true" path="C::"/>
+         <folder compile="true" path="C::/Users/mbleistein/workspaces/bankdemoJava/externalJars"/>
+         <folder compile="true" path="dist"/>
+         <folder compile="true" path="externalJars"/>
+      </folders>
+   </files>
+</project>

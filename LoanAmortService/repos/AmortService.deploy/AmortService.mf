@@ -1,0 +1,14 @@
+<?xml version="1.0" encoding="utf-8" ?>
+<Manifest>
+    <Application Name="LOANAMORT" ServiceType="RESTJ" BitMode="64" Path="/home/mabuka/projects/bankdemoJavaLinux/LoanAmortService/bin"/>
+    <FileList>
+        <File>/home/mabuka/projects/bankdemoJavaLinux/LoanAmortService/repos/AmortService.deploy/AmortService.idt</File>
+<File>/home/mabuka/projects/bankdemoJavaLinux/LoanAmortService/repos/AmortService.deploy/AmortService.json</File>
+    </FileList>
+    <Service Qualifier="/finance/AmortService/1.0" Name="/home/mabuka/projects/bankdemoJavaLinux/LoanAmortService/repos/AmortService" XManagement="Application">
+        <Operation>AmortInfo</Operation>
+    </Service>
+    <Headers>
+        <AllowCredentials>false</AllowCredentials>
+    </Headers>
+</Manifest>
