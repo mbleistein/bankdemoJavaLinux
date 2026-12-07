@@ -15,7 +15,7 @@ xsi:schemaLocation="http://maven.apache.org/POM/4.0.0 https://maven.apache.org/x
     <description>Java Classes to Begin Batch Report Processing</description>
     
     <properties>
-  		<product.install.dir>C:\RocketSoftware\ED</product.install.dir>
+	    <product.install.dir>/opt/rocketsoftware/EnterpriseDeveloper</product.install.dir>
     </properties> 
      
     <build>
