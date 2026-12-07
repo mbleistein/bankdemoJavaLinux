@@ -1,0 +1,35 @@
+version: 0.2
+
+env:
+  variables:
+    build_version: "0.1"
+
+phases:
+  install:
+    commands:
+      # install prerequisites
+      - export M2_HOME=/opt/maven/apache-maven-3.9.9
+      - export ANT_HOME=$(find $MFPRODBASE/remotedev/ant -type d -name 'apache-ant*')
+      - export PATH=$JAVA_HOME/bin:$M2_HOME/bin:$ANT_HOME/bin:$PATH
+      - . $MFPRODBASE/bin/cobsetenv
+    finally:
+      # nothing special here 
+  pre_build:
+    commands:
+  build:
+    commands:
+      # build and install cobol jvm project and cobol rts
+      - mvn -f cobjvm-pdf-parent/pom.xml clean install
+      - ant -lib $COBDIR/lib/mfant.jar -f .cobolBuild
+  post_build:
+    commands:
+      # copy class files and depencencies to main folder for packaging
+      #- mvn -q -f AWSLambda/pom2.xml dependency:copy-dependencies -DoutputDirectory=$PWD/lib
+      #- cd AWSLambda/target/classes
+      #- find . -name "*.class" | xargs cp --parents -t ../../../
+artifacts:
+  files:
+      - BankdemoVSAMAscii/system/loadlib/*
+      - externalJars/*
+      - scripts/*
+      - appspec.yml

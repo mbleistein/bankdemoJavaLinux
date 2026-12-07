@@ -11,7 +11,8 @@ xsi:schemaLocation="http://maven.apache.org/POM/4.0.0 https://maven.apache.org/x
       <module>../coboljvm-pdf</module>
       <module>../coboljvm-loanamortclient</module> 
       <module>../coboljvm_cryptapis</module>  
-      <module>../bankdemoBatchJVM</module> 
+      <module>../bankdemoBatchJVM</module>
+      <module>../BankdemoVSAMAscii</module>        
       <module>../BankdemoBatchReport</module>      
       <module>../common-coboljvm-dist</module>                          
   </modules>  

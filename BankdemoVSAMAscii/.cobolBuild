@@ -6,10 +6,10 @@
 	<!--  ***********************************  -->
 	<property name="mf.buildfile.version" value="12.1"/>
 	<property name="mf.createCar" value="false"/>
-	<property name="pathVar.PARENT_LOC" value="${env.PARENT_LOC}"/>
 	<property name="pathVar.WORKSPACE_LOC" value="${env.WORKSPACE_LOC}"/>
-	<property name="pathVar.PROJECT_LOC" value="${basedir}"/>
+	<property name="pathVar.PARENT_LOC" value="${env.PARENT_LOC}"/>
 	<property name="pathVar.ECLIPSE_HOME" value="${env.ECLIPSE_HOME}"/>
+	<property name="pathVar.PROJECT_LOC" value="${basedir}"/>
 	<property environment="env"/>
 	<property name="mf.projectLocation.BankdemoVSAMAscii" value="${basedir}"/>
 	<property name="mf.cfg" value="New_Configuration"/>
@@ -28,10 +28,10 @@
 	<property name="mf.destDir.cfg.New_Configuration" value="${basedir}/system/loadlib"/>
 	<property name="mf.rdfpath" value="${basedir}/system/loadlib"/>
 	<target name="printLocations">
-		<echo message="Project Location: &apos;pathVar.PARENT_LOC&apos;=${pathVar.PARENT_LOC}"/>
 		<echo message="Project Location: &apos;pathVar.WORKSPACE_LOC&apos;=${pathVar.WORKSPACE_LOC}"/>
-		<echo message="Project Location: &apos;pathVar.PROJECT_LOC&apos;=${pathVar.PROJECT_LOC}"/>
+		<echo message="Project Location: &apos;pathVar.PARENT_LOC&apos;=${pathVar.PARENT_LOC}"/>
 		<echo message="Project Location: &apos;pathVar.ECLIPSE_HOME&apos;=${pathVar.ECLIPSE_HOME}"/>
+		<echo message="Project Location: &apos;pathVar.PROJECT_LOC&apos;=${pathVar.PROJECT_LOC}"/>
 		<echo message="Project Location: &apos;project.BankdemoVSAMAscii&apos;=${mf.projectLocation.BankdemoVSAMAscii}"/>
 	</target>
 	<!--  ******************************  -->

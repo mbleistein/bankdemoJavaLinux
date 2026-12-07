@@ -21,6 +21,8 @@
          <path enabled="false" name="/BankdemoVSAMAscii/system/sysloadlib" type="mfpath"/>
          <path enabled="false" name="/BankdemoVSAMAscii/system/rdef/backup" type="mfpath"/>
          <path enabled="true" name="/BankdemoVSAMAscii/copybook" type="mfpath"/>
+         <path enabled="false" name="/BankdemoVSAMAscii/target" type="mfpath"/>
+         <path enabled="false" name="/BankdemoVSAMAscii/target/antrun" type="mfpath"/>
       </copybook-paths>
       <build-precedence-paths>
          <path enabled="true" name="/BankdemoVSAMAscii" type="mfpath"/>
@@ -42,6 +44,8 @@
          <path enabled="true" name="/BankdemoVSAMAscii/system/sysloadlib" type="mfpath"/>
          <path enabled="true" name="/BankdemoVSAMAscii/system/rdef/backup" type="mfpath"/>
          <path enabled="true" name="/BankdemoVSAMAscii/copybook" type="mfpath"/>
+         <path enabled="true" name="/BankdemoVSAMAscii/target" type="mfpath"/>
+         <path enabled="true" name="/BankdemoVSAMAscii/target/antrun" type="mfpath"/>
       </build-precedence-paths>
       <configurations default="New Configuration" linkedWith="2017">
          <configuration commonDirectivesConfigData="" commonDirectivesState="off" description="New Configuration" type="all_dll">
@@ -130,6 +134,8 @@
          <path enabled="false" name="/BankdemoVSAMAscii/system/rdef/backup" type="mfpath"/>
          <path enabled="false" name="/BankdemoVSAMAscii/system/logs" type="mfpath"/>
          <path enabled="false" name="/BankdemoVSAMAscii/system/logs/xalogs" type="mfpath"/>
+         <path enabled="false" name="/BankdemoVSAMAscii/target" type="mfpath"/>
+         <path enabled="false" name="/BankdemoVSAMAscii/target/antrun" type="mfpath"/>
       </imscopy-paths>
       <jcl-include-paths>
          <path enabled="true" name="/BankdemoVSAMAscii" type="mfpath"/>
@@ -160,6 +166,8 @@
          <path enabled="false" name="/BankdemoVSAMAscii/system/rdef/backup" type="mfpath"/>
          <path enabled="false" name="/BankdemoVSAMAscii/system/logs" type="mfpath"/>
          <path enabled="false" name="/BankdemoVSAMAscii/system/logs/xalogs" type="mfpath"/>
+         <path enabled="false" name="/BankdemoVSAMAscii/target" type="mfpath"/>
+         <path enabled="false" name="/BankdemoVSAMAscii/target/antrun" type="mfpath"/>
       </jcl-include-paths>
       <asmmacro-paths>
          <path enabled="true" name="/BankdemoVSAMAscii" type="mfpath"/>
@@ -190,6 +198,8 @@
          <path enabled="false" name="/BankdemoVSAMAscii/system/rdef/backup" type="mfpath"/>
          <path enabled="false" name="/BankdemoVSAMAscii/system/logs" type="mfpath"/>
          <path enabled="false" name="/BankdemoVSAMAscii/system/logs/xalogs" type="mfpath"/>
+         <path enabled="false" name="/BankdemoVSAMAscii/target" type="mfpath"/>
+         <path enabled="false" name="/BankdemoVSAMAscii/target/antrun" type="mfpath"/>
       </asmmacro-paths>
       <dependent-projects/>
       <asm_link_settings>

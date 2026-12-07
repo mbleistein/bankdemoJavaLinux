@@ -1,0 +1,77 @@
+<project xmlns="http://maven.apache.org/POM/4.0.0" xmlns:xsi="http://www.w3.org/2001/XMLSchema-instance" xsi:schemaLocation="http://maven.apache.org/POM/4.0.0 http://maven.apache.org/xsd/maven-4.0.0.xsd">
+ <modelVersion>4.0.0</modelVersion>
+ <parent>
+    <groupId>com.amcpresales</groupId>
+    <artifactId>cobjvm-pdf-parent</artifactId>
+    <version>0.0.1-SNAPSHOT</version>
+    <relativePath>../cobjvm-pdf-parent/pom.xml</relativePath>
+ </parent> 
+
+ <artifactId>BankdemoVSAMAscii</artifactId>
+ <name>BankdemoVSAMAscii</name>
+ <properties>
+  <project.build.sourceEncoding>UTF-8</project.build.sourceEncoding>
+  <project.output.dir>${project.basedir}/system/loadlib</project.output.dir>  
+ </properties>
+ <build>
+<plugins>
+ <plugin>
+    <groupId>org.apache.maven.plugins</groupId>
+    <artifactId>maven-antrun-plugin</artifactId>
+    <version>3.0.0</version>
+    <executions>
+     <execution>
+      <id>build</id>
+        <phase>compile</phase>
+         <configuration>
+          <target>
+            <ant antfile="${project.basedir}/.cobolBuild" target="combinedbuild" />
+          </target>
+         </configuration>
+         <goals>
+          <goal>run</goal>
+         </goals>
+      </execution>
+      <execution>
+       <id>clean</id>
+       <phase>clean</phase>
+        <configuration>
+         <target>
+          <ant antfile="${project.basedir}/.cobolBuild" target="clean" />
+         </target>
+        </configuration>
+        <goals>
+         <goal>run</goal>
+        </goals>
+      </execution>
+     </executions>
+     <dependencies>
+      <dependency>
+       <groupId>ant-contrib</groupId>
+       <artifactId>ant-contrib</artifactId>
+       <version>1.0b3</version>
+       <exclusions>
+        <exclusion>
+         <groupId>ant</groupId>
+         <artifactId>ant</artifactId>
+        </exclusion>
+       </exclusions>
+      </dependency>
+      <dependency>
+        <groupId>com.microfocus.cobol.build</groupId>
+        <artifactId>mfant</artifactId>
+        <version>12.0.0</version>
+       </dependency>
+      </dependencies>
+   </plugin>
+   <plugin>
+     <groupId>org.apache.maven.plugins</groupId>
+     <artifactId>maven-install-plugin</artifactId>
+     <version>3.2.0</version>
+     <configuration>
+      <skip>true</skip>
+     </configuration>
+   </plugin>
+  </plugins> 
+ </build>
+</project>

@@ -19,6 +19,7 @@
          <path enabled="false" name="/coboljvm-pdf/target/maven-status/maven-compiler-plugin/compile" type="mfpath"/>
          <path enabled="false" name="/coboljvm-pdf/target/maven-status/maven-compiler-plugin/compile/default-compile" type="mfpath"/>
          <path enabled="false" name="/coboljvm-pdf/externalJars" type="mfpath"/>
+         <path enabled="true" name="/coboljvm-pdf/target/test-classes" type="mfpath"/>
       </copybook-paths>
       <configurations default="New Configuration" linkedWith="2017">
          <configuration commonDirectivesConfigData="" commonDirectivesState="hybrid" description="New Configuration" type="jvm">
