@@ -15,8 +15,8 @@
 //             PYSCRIPT='batrpt.py',
 //             ARGS='hello world'
 //STDENV   DD  *
-set PYTHONPATH=%BANKROOT%\python;%PYTHONPATH%
-set ESPY_WORKING_DIR=%BANKROOT%\python
+export PYTHONPATH=$BANKROOT/python:$PYTHONPATH
+export ESPY_WORKING_DIR=$BANKROOT/python
 /*
 //MAINARGS DD  *
 extraArg1 extraArg2

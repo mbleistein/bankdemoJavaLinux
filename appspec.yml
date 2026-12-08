@@ -1,0 +1,66 @@
+version: 0.0
+os: linux
+files:
+  - source: BankdemoVSAMAscii/system/loadlib
+    destination: /home/mabuka/projects/bankdemoJavaLinux/BankdemoVSAMAscii/system/loadlib
+    file_exists_behavior: OVERWRITE
+  - source: externalJars
+    destination: /home/mabuka/projects/bankdemoJavaLinux/externalJars
+      file_exists_behavior: OVERWRITE  
+#
+#
+permissions:
+  - object: /home/mabuka/projects/bankdemoJavaLinux/BankdemoVSAMAscii/system/loadlib
+    pattern: "*.so"
+    owner: mabuka
+    group: mabuka
+    mode: 775
+    type:
+      - file
+#
+  - object: /home/mabuka/projects/bankdemoJavaLinux/BankdemoVSAMAscii/system/loadlib
+    pattern: "*.o*"
+    owner: mabuka
+    group: mabuka
+    mode: 464
+    type:
+      - file
+#
+  - object: /home/mabuka/projects/bankdemoJavaLinux/BankdemoVSAMAscii/system/loadlib
+    pattern: "*.idy"
+    owner: mabuka
+    group: mabuka
+    mode: 464
+    type:
+      - file
+
+# Copy external Jars during Maven Build test02
+  - object: /home/mabuka/projects/bankdemoJavaLinux/externalJars
+    pattern: "*.jar"
+    owner: mabuka
+    group: mabuka
+    mode: 775
+    type:
+      - file        
+#
+  - object: /home/mabuka/projects/bankdemoJavaLinux/BankdemoVSAMAscii/system
+    pattern: "loadlib"
+    owner: mabuka
+    group: mabuka
+    mode: 755
+    type:
+      - directory
+#
+  - object: /home/mabuka/projects/bankdemoJavaLinux
+    pattern: "externalJars"
+    owner: mabuka
+    group: mabuka
+    mode: 755
+    type:
+      - directory      
+#
+hooks:
+  BeforeInstall:
+    - location: scripts/stopregion.sh
+  AfterInstall:
+    - location: scripts/startregion.sh    

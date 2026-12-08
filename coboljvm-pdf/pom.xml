@@ -15,7 +15,7 @@
 	<name>coboljvm-pdf</name>
 	
 	<properties>
-		<product.install.dir>C:\RocketSoftware\ED</product.install.dir>
+		<product.install.dir>/opt/rocketsoftware/EnterpriseDeveloper</product.install.dir>
 	</properties>
 
 	<!-- product.install.dir could be updated with ${env.COBDIR}, if COBIR is set -->
