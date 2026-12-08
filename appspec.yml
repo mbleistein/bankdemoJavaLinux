@@ -34,7 +34,7 @@ permissions:
     type:
       - file
 
-# Copy external Jars during Maven Build
+# Copy external Jars during Maven Build test02
   - object: /home/mabuka/projects/bankdemoJavaLinux/externalJars
     pattern: "*.jar"
     owner: mabuka
