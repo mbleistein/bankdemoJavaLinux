@@ -2,7 +2,7 @@
       *   BMS Screen Painter
       *   MapSet Name   MBANK50
       *   Date Created  12/08/2026
-      *   Time Created  00:19:40
+      *   Time Created  22:13:36
 
       *  Input Data For Map BANK50A
          01 BANK50AI REDEFINES MAPAREA.
