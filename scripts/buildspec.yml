@@ -2,7 +2,8 @@ version: 0.2
 
 env:
   variables:
-    build_version: "0.1"
+    build_version: "1.0"
+    MAVEN_OPTS: "--enable-native-access=ALL-UNNAMED"
 
 phases:
   install:
