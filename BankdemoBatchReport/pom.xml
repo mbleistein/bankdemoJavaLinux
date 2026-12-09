@@ -52,21 +52,18 @@ xsi:schemaLocation="http://maven.apache.org/POM/4.0.0 https://maven.apache.org/x
     </build>
 
     <dependencies>
-        <!-- Paste this exact block -->
         <dependency>
             <groupId>commons-logging</groupId>
             <artifactId>commons-logging</artifactId>
             <version>1.4.0</version>
         </dependency>        
     
-        <!-- 2. Second dependent COBOL JVM project -->
         <dependency>
             <groupId>com.amcpresales</groupId>
             <artifactId>coboljvm-loanamortclient</artifactId> 
             <version>${project.version}</version>
         </dependency>
     
-        <!-- 3. Third dependent COBOL JVM project -->
         <dependency>
             <groupId>com.amcpresales</groupId>
             <artifactId>coboljvm-pdf</artifactId>

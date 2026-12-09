@@ -20,7 +20,7 @@ phases:
     commands:
       # build and install cobol jvm project and cobol rts
       - mvn -f cobjvm-pdf-parent/pom.xml clean install
-      - ant -lib $COBDIR/lib/mfant.jar -f .cobolBuild
+      # ant -lib $COBDIR/lib/mfant.jar -f .cobolBuild
   post_build:
     commands:
       # copy class files and depencencies to main folder for packaging

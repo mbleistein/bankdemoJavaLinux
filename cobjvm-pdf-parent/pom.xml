@@ -6,7 +6,14 @@ xsi:schemaLocation="http://maven.apache.org/POM/4.0.0 https://maven.apache.org/x
   <artifactId>cobjvm-pdf-parent</artifactId>
   <version>0.0.1-SNAPSHOT</version>
   <packaging>pom</packaging>
-  
+
+  <repositories>
+      <repository>
+          <id>rocket-repo</id>
+	  <name>Rocket Software Local Repository</name>
+	  <url>file://${project.basedir}/../rocket-maven-repo</url>
+      </repository>
+  </repositories>
   <modules>
       <module>../coboljvm-pdf</module>
       <module>../coboljvm-loanamortclient</module> 

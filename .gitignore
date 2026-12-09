@@ -30,6 +30,8 @@
 *.tar.gz
 *.rar
 # Explicitly included files
+!rocket-maven-repo/
+!rocket-maven-repo/**
 !externalJars/
 !externalJars/**
 !/BankdemoVSAMAscii/system/catalog/
