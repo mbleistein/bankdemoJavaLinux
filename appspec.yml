@@ -6,7 +6,7 @@ files:
     file_exists_behavior: OVERWRITE
   - source: externalJars
     destination: /home/mabuka/projects/bankdemoJavaLinux/externalJars
-      file_exists_behavior: OVERWRITE  
+    file_exists_behavior: OVERWRITE  
 #
 #
 permissions:
@@ -34,6 +34,20 @@ permissions:
     type:
       - file
 
+permissions:
+  - object: /home/mabuka/projects/bankdemoJavaLinux/BankdemoVSAMAscii/system/loadlib
+    pattern: "com/**"
+    owner: mabuka
+    group: mabuka
+    mode: 775
+    type:
+      - directory
+permissions:
+  - object: /home/mabuka/projects/bankdemoJavaLinux/BankdemoVSAMAscii/system/loadlib
+    pattern: "com/**/*.jar"
+    owner: mabuka
+    group: mabuka
+    mode: 644 
 # Copy external Jars during Maven Build test02
   - object: /home/mabuka/projects/bankdemoJavaLinux/externalJars
     pattern: "*.jar"
