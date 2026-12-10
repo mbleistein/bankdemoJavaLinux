@@ -19,15 +19,6 @@
 	</properties>
 
 	<!-- product.install.dir could be updated with ${env.COBDIR}, if COBIR is set -->
-	 
-	<pluginRepositories>
-		<pluginRepository>
-			<id>microfocus-repo</id>
-			<name>Rocket Software Repository</name>
-			<url>file://${product.install.dir}/etc/m2repo</url>
-		</pluginRepository>
-	</pluginRepositories>
-
 	<build>
 		<sourceDirectory>src</sourceDirectory>
 		<plugins>

@@ -7,6 +7,13 @@ xsi:schemaLocation="http://maven.apache.org/POM/4.0.0 https://maven.apache.org/x
   <version>0.0.1-SNAPSHOT</version>
   <packaging>pom</packaging>
 
+  <pluginRepositories>
+      <pluginRepository>
+          <id>rocket-plugin-repo</id>
+          <name>Rocket Software Local Plugin Repository</name>
+          <url>file://${project.basedir}/../rocket-maven-repo</url>
+      </pluginRepository>
+  </pluginRepositories>
   <repositories>
       <repository>
           <id>rocket-repo</id>

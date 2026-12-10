@@ -1,0 +1,304 @@
+<?xml version="1.0" encoding="UTF-8"?>
+
+<!-- 
+	(C) 2020-2025 Rocket Software, Inc. or its affiliates. All Rights Reserved.
+-->
+
+<project xmlns="http://maven.apache.org/POM/4.0.0"
+	xmlns:xsi="http://www.w3.org/2001/XMLSchema-instance"
+	xsi:schemaLocation="http://maven.apache.org/POM/4.0.0 http://maven.apache.org/xsd/maven-4.0.0.xsd">
+	<modelVersion>4.0.0</modelVersion>
+
+	<groupId>com.microfocus.maven</groupId>
+	<artifactId>microfocus-maven-parent</artifactId>
+	<version>1.1.0</version>
+	<packaging>pom</packaging>
+
+	<name>rocketsoftware-parent</name>
+	<description>Rocket Software Maven Parent</description>
+
+	<url>https://www.rocketsoftware.com/</url>
+
+	<organization>
+		<name>Rocket Software</name>
+		<url>https://www.rocketsoftware.com/</url>
+	</organization>
+
+	<licenses>
+		<license>
+			<name>Rocket Software End User License Agreement</name>
+			<url>LICENSE</url>
+			<distribution>manual</distribution>
+		</license>
+	</licenses>
+
+	<properties>
+		<project.build.sourceEncoding>UTF-8</project.build.sourceEncoding>
+		<maven.compiler.source>21</maven.compiler.source>
+		<maven.compiler.target>21</maven.compiler.target>
+		<spotbugs.skip>true</spotbugs.skip>
+		<pmd.skip>true</pmd.skip>
+		<signing.skip>false</signing.skip>
+	</properties>
+
+	<distributionManagement>
+		<repository>
+			<id>dev-repo</id>
+			<url>file:${basedir}/../../bin/dev-repo</url>
+		</repository>
+	</distributionManagement>
+	
+	<repositories>
+		<repository>
+			<id>dev-repo</id>
+			<url>file:${basedir}/../../bin/dev-repo</url>
+		</repository>
+	</repositories>
+		
+	<build>
+		<outputDirectory>bin/classes</outputDirectory>
+		<directory>bin</directory>
+		<plugins>
+			<plugin>
+				<groupId>org.apache.maven.plugins</groupId>
+				<artifactId>maven-shade-plugin</artifactId>
+				<executions>
+					<execution>
+						<id>shade</id>
+						<phase>package</phase>
+						<goals>
+							<goal>shade</goal>
+						</goals>
+						<configuration>
+							<artifactSet>
+								<excludes>
+									<exclude>org.codehaus.plexus:*</exclude>
+								</excludes>
+							</artifactSet>
+							<filters>
+								<filter>
+									<artifact>*:*</artifact>
+									<includes>
+										<!-- archetype requirements -->
+										<include>archetype-resources/**</include>
+										<include>META-INF/maven/archetype-metadata.xml</include>
+										<!-- plugin requirements -->
+										<include>com/microfocus/**</include>
+										<include>META-INF/maven/com.microfocus.eclipse/**</include>
+										<include>META-INF/maven/com.microfocus.maven/**</include>
+										<include>META-INF/maven/plugin.xml</include>
+										<include>META-INF/MANIFEST.MF</include>
+										<!-- common requirements -->
+										<include>META-INF/LICENSE</include>
+									</includes>
+								</filter>
+							</filters>
+							<transformers>
+								<transformer
+									implementation="org.apache.maven.plugins.shade.resource.ManifestResourceTransformer">
+									<manifestEntries>
+										<Built-By>Rocket Software</Built-By>
+										<Specification-Title>RocketSoftware JVM COBOL Build API</Specification-Title>
+										<Specification-Version>${project.version}</Specification-Version>
+										<Specification-Vendor>Rocket Software</Specification-Vendor>
+										<Implementation-Title>RocketSoftware JVM COBOL Build API</Implementation-Title>
+										<Implementation-Version>${project.version}</Implementation-Version>
+										<Implementation-Vendor-Id>${project.groupId}</Implementation-Vendor-Id>
+										<Implementation-Vendor>Rocket Software</Implementation-Vendor>
+									</manifestEntries>
+								</transformer>
+							</transformers>
+						</configuration>
+					</execution>
+				</executions>
+			</plugin>
+			<plugin>
+				<groupId>org.apache.maven.plugins</groupId>
+				<artifactId>maven-antrun-plugin</artifactId>
+				<executions>
+					<execution>
+						<id>get-license</id>
+						<phase>prepare-package</phase>
+						<goals>
+							<goal>run</goal>
+						</goals>
+						<configuration>
+							<target>
+								<copy file="${basedir}/../../legal/license.txt" tofile="${project.build.outputDirectory}/META-INF/LICENSE"/>
+							</target>
+						</configuration>
+					</execution>
+				</executions>
+			</plugin>
+			<!-- attach to verify phase -->
+			<!-- be sure to update relevant instructions in the com.microfocus.eclipse.configuration.parent xml -->
+			<plugin>
+				<groupId>com.github.spotbugs</groupId>
+				<artifactId>spotbugs-maven-plugin</artifactId>
+				<configuration>
+					<onlyAnalyze>com.microfocus.-</onlyAnalyze>
+					<excludeFilterFile>${basedir}/../../findbugs/findbugs_exclude_filter.xml</excludeFilterFile>
+					<failOnError>false</failOnError>
+					<spotbugsXmlOutputDirectory>${project.build.directory}/spotbugs/</spotbugsXmlOutputDirectory>
+					<spotbugsXmlOutput>false</spotbugsXmlOutput> <!-- strangely, it is still produced -->
+					<maxHeap>1536</maxHeap>
+					<outputDirectory>${project.build.directory}/spotbugs/</outputDirectory> <!-- not quite useful -->
+					<xmlOutput>true</xmlOutput>
+					<xmlOutputDirectory>${project.build.directory}/spotbugs/</xmlOutputDirectory>
+				</configuration>
+				<executions>
+					<execution>
+						<id>spotbugs-run</id>
+						<phase>verify</phase>
+						<goals>
+							<goal>spotbugs</goal>
+						</goals>
+					</execution>
+				</executions>
+			</plugin>
+			<plugin>
+				<groupId>org.apache.maven.plugins</groupId>
+				<artifactId>maven-pmd-plugin</artifactId>
+				<configuration>
+					<failOnViolation>false</failOnViolation>
+					<excludeRoots>
+						<excludeRoot>**/antlrgen/</excludeRoot> <!-- antlr -->
+						<!-- tools.imtkgen => is excluded from the project itself -->
+						<excludeRoot>**/src-gen/</excludeRoot> <!-- eai.comms, tools.imtk -->
+					</excludeRoots>
+					<linkXRef>flase</linkXRef>
+					<outputDirectory>${project.build.directory}/pmd/</outputDirectory>
+					<rulesets>
+						<ruleset>${basedir}/../../projects/com.microfocus.eclipse.core/rules/bestpractices.xml</ruleset>
+						<ruleset>${basedir}/../../projects/com.microfocus.eclipse.core/rules/codestyle.xml</ruleset>
+						<ruleset>${basedir}/../../projects/com.microfocus.eclipse.core/rules/design.xml</ruleset>
+						<ruleset>${basedir}/../../projects/com.microfocus.eclipse.core/rules/errorprone.xml</ruleset>
+						<ruleset>${basedir}/../../projects/com.microfocus.eclipse.core/rules/mfrules.xml</ruleset>
+						<ruleset>${basedir}/../../projects/com.microfocus.eclipse.core/rules/multithreading.xml</ruleset>
+						<ruleset>${basedir}/../../projects/com.microfocus.eclipse.core/rules/performance.xml</ruleset>
+					</rulesets>
+					<rulesetsTargetDirectory>${project.build.directory}/pmd/</rulesetsTargetDirectory>
+					<showPmdLog>false</showPmdLog>
+					<targetDirectory>${project.build.directory}/pmd/</targetDirectory>
+				</configuration>
+				<executions>
+					<execution>
+						<id>pmd-run</id>
+						<phase>verify</phase>
+						<goals>
+							<goal>pmd</goal>
+						</goals>
+					</execution>
+				</executions>
+			</plugin>
+			<plugin>
+				<groupId>org.owasp</groupId>
+				<artifactId>dependency-check-maven</artifactId>
+				<configuration>
+					<failOnError>false</failOnError>
+					<outputDirectory>${project.build.directory}/dependency-check/</outputDirectory>
+					<skipSystemScope>true</skipSystemScope>
+					<suppressionFile>${basedir}/../../dependency-check-ant/suppressions.xml</suppressionFile>
+				</configuration>
+				<executions>
+					<execution>
+						<goals>
+							<goal>check</goal>
+						</goals>
+					</execution>
+				</executions>
+			</plugin>
+		</plugins>
+
+		<pluginManagement><!-- lock down plugins versions to avoid using Maven 
+				defaults (may be moved to parent pom) -->
+			<plugins>
+				<plugin>
+					<artifactId>maven-clean-plugin</artifactId>
+					<version>3.2.0</version>
+				</plugin>
+				<!-- see http://maven.apache.org/ref/current/maven-core/default-bindings.html#Plugin_bindings_for_maven-plugin_packaging -->
+				<plugin>
+					<artifactId>maven-resources-plugin</artifactId>
+					<version>3.3.1</version>
+				</plugin>
+				<plugin>
+					<artifactId>maven-archetype-plugin</artifactId>
+					<version>3.2.1</version>
+				</plugin>
+				<plugin>
+					<artifactId>maven-compiler-plugin</artifactId>
+					<version>3.11.0</version>
+				</plugin>
+				<plugin>
+					<artifactId>maven-plugin-plugin</artifactId>
+					<version>3.9.0</version>
+				</plugin>
+				<plugin>
+					<artifactId>maven-surefire-plugin</artifactId>
+					<version>3.1.2</version>
+				</plugin>
+				<plugin>
+					<artifactId>maven-jar-plugin</artifactId>
+					<version>3.3.0</version>
+				</plugin>
+				<plugin>
+					<artifactId>maven-shade-plugin</artifactId>
+					<version>3.4.1</version>
+				</plugin>
+				<plugin>
+					<artifactId>maven-install-plugin</artifactId>
+					<version>3.1.1</version>
+				</plugin>
+				<plugin>
+					<artifactId>maven-deploy-plugin</artifactId>
+					<version>3.1.1</version>
+				</plugin>
+				<plugin>
+					<artifactId>maven-antrun-plugin</artifactId>
+					<version>3.1.0</version>
+				</plugin>
+				<!-- reports -->
+				<plugin>
+					<groupId>com.github.spotbugs</groupId>
+					<artifactId>spotbugs-maven-plugin</artifactId>
+					<version>4.7.3.6</version>
+					<dependencies>
+						<!-- overwrite dependency on spotbugs if you want to specify the version of spotbugs -->
+						<dependency>
+							<groupId>com.github.spotbugs</groupId>
+							<artifactId>spotbugs</artifactId>
+							<version>4.8.0</version>
+						</dependency>
+					</dependencies>
+				</plugin>
+				<plugin>
+					<groupId>org.owasp</groupId>
+					<artifactId>dependency-check-maven</artifactId>
+					<version>7.3.2</version>
+				</plugin>
+				<!-- Currently pmd 6.9.0 is required. However it is not default to any 
+					maven-pmd-plugin version see map btwn maven-pmd-plugin and pmd bottom of 
+					this page: https://maven.apache.org/plugins/maven-pmd-plugin/examples/upgrading-PMD-at-runtime.html. 
+					Therefore it is manually set-up. -->
+				<plugin>
+					<artifactId>maven-pmd-plugin</artifactId>
+					<version>3.21.2</version>
+					<dependencies>
+						<dependency>
+							<groupId>net.sourceforge.pmd</groupId>
+							<artifactId>pmd-core</artifactId>
+							<version>6.55.0</version>
+						</dependency>
+						<dependency>
+							<groupId>net.sourceforge.pmd</groupId>
+							<artifactId>pmd-java</artifactId>
+							<version>6.55.0</version>
+						</dependency>
+					</dependencies>
+				</plugin>
+			</plugins>
+		</pluginManagement>
+	</build>
+
+</project>

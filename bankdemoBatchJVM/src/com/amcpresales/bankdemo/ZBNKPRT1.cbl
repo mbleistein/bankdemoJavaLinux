@@ -263,7 +263,7 @@
 021600 PROCEDURE DIVISION using by value cmds as String occurs any.
 
            move "Entering" to WS-CONSOLE-MESSAGE
-           display "entering with display..." upon console
+      *     display "entering with display..." upon console
            invoke type 
              System ::out::println("ZBNKPRT1 - " & 
       -                         WS-CONSOLE-MESSAGE)

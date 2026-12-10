@@ -1,0 +1,81 @@
+<?xml version="1.0" encoding="UTF-8"?>
+
+<!-- 
+	(C) 2020-2025 Rocket Software, Inc. or its affiliates. All Rights Reserved. 
+-->
+
+<project xmlns="http://maven.apache.org/POM/4.0.0"
+	xmlns:xsi="http://www.w3.org/2001/XMLSchema-instance"
+	xsi:schemaLocation="http://maven.apache.org/POM/4.0.0 http://maven.apache.org/xsd/maven-4.0.0.xsd">
+	<modelVersion>4.0.0</modelVersion>
+
+	<parent>
+		<groupId>com.microfocus.maven</groupId>
+		<artifactId>microfocus-maven-parent</artifactId>
+		<version>1.1.0</version>
+		<relativePath>../microfocus-maven-parent/pom.xml</relativePath>
+	</parent>
+
+	<artifactId>microfocus-coboljvm-mfunit-archetype</artifactId>
+	<packaging>maven-archetype</packaging>
+
+	<name>JVM COBOL MFUnit Maven Archetype</name>
+	<description>Maven archetype for creating Rocket Software COBOL JVM MFUnit projects.</description>
+
+	<build>
+		<outputDirectory>bin/classes</outputDirectory>
+		<directory>bin</directory>
+		<extensions>
+			<extension>
+				<groupId>org.apache.maven.archetype</groupId>
+				<artifactId>archetype-packaging</artifactId>
+				<version>3.2.1</version>
+			</extension>
+		</extensions>
+		<plugins>
+			<plugin>
+				<groupId>org.apache.maven.plugins</groupId>
+				<artifactId>maven-antrun-plugin</artifactId>
+				<executions>
+					<execution>
+						<id>sign-jars</id>
+						<phase>package</phase>
+						<configuration>
+							<skip>${signing.skip}</skip>
+							<target>
+								<path id="files.to.sign">
+									<fileset dir="${project.build.directory}">
+										<include name="**/*microfocus-coboljvm-mfunit-archetype-*.jar" />
+									</fileset>
+								</path>
+								<ant antfile="signjars.xml" dir="${basedir}/../../releng/com.microfocus.eclipse.configuration">
+									<reference refid="files.to.sign"/>
+								</ant>
+							</target>
+						</configuration>
+						<goals>
+							<goal>run</goal>
+						</goals>
+					</execution>
+				</executions>
+			</plugin>
+			<!-- Skip spotbugs for archetype plugin as it does not contain classfiles. -->
+			<plugin>
+				<groupId>com.github.spotbugs</groupId>
+				<artifactId>spotbugs-maven-plugin</artifactId>
+				<configuration>
+					<skip>true</skip>
+				</configuration>
+				<executions>
+					<execution>
+						<id>spotbugs-run</id>
+						<phase>verify</phase>
+						<goals>
+							<goal>spotbugs</goal>
+						</goals>
+					</execution>
+				</executions>
+			</plugin>
+		</plugins>
+	</build>
+</project>

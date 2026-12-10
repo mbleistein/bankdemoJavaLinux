@@ -1,7 +1,9 @@
 # Compiled class file
 *.class
 
-#*.dat
+*.dat
+*.DAT
+*.pro
 
 # Folders
 /BankdemoVSAMAscii/system/loadlib/

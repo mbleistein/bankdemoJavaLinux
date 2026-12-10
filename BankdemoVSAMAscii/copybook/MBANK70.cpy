@@ -1,8 +1,8 @@
       *   Rocket COBOL 2022  12.0.00
       *   BMS Screen Painter
       *   MapSet Name   MBANK70
-      *   Date Created  12/09/2026
-      *   Time Created  20:09:33
+      *   Date Created  12/10/2026
+      *   Time Created  02:25:30
 
       *  Input Data For Map BANK70A
          01 BANK70AI REDEFINES MAPAREA.
