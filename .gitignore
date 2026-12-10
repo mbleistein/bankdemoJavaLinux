@@ -34,8 +34,8 @@
 # Explicitly included files
 !rocket-maven-repo/
 !rocket-maven-repo/**
-!externalJars/
-!externalJars/**
+#!externalJars/
+#!externalJars/**
 !/BankdemoVSAMAscii/system/catalog/
 !/BankdemoVSAMAscii/system/catalog/**
 

@@ -2,7 +2,7 @@
       *   BMS Screen Painter
       *   MapSet Name   MBANK80
       *   Date Created  12/10/2026
-      *   Time Created  02:25:30
+      *   Time Created  19:15:09
 
       *  Input Data For Map BANK80A
          01 BANK80AI REDEFINES MAPAREA.
